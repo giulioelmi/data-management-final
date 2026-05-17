@@ -1,0 +1,5 @@
+
+# Local credentials - do not commit
+msba405-yelp-weather/msba405-yelp-weather.json
+.env
+*.env
